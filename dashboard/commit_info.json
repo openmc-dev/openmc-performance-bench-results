@@ -219,6 +219,11 @@
   "pr": 4130,
   "title": "Report unresolvable nuclide names instead of terminating (#4130)"
  },
+ "8b238a2c405111761136ade44e94a9385ab3eb41": {
+  "author": "Grego01-biot",
+  "pr": 4141,
+  "title": "Adding multigroup photon transport capability in MC mode (#4141)"
+ },
  "8e30e9de4c71e5468a79f60dd17e6631f76af0a0": {
   "author": "rpinho",
   "pr": 4243,
