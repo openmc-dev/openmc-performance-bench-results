@@ -244,6 +244,11 @@
   "pr": 4201,
   "title": "Find only the C++ OpenMP component for projects that link against OpenMC (#4201)"
  },
+ "936c884ed2ddfce8c199228f10b175ec823e3b11": {
+  "author": "jtramm",
+  "pr": 4246,
+  "title": "Random Ray Domain Decomposed Load Balancing MPI Optimization (#4246)"
+ },
  "93b147fa49d15e13c9d3cef7a7b0430a9b2ab86a": {
   "author": "GuySten",
   "pr": 4158,
