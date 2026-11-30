@@ -159,6 +159,11 @@
   "pr": 4110,
   "title": "Adaptive Volume Estimators (#4110)"
  },
+ "5a4bb3f50815cfae39aecf2ebdf8af19bc4e56a7": {
+  "author": "paulromano",
+  "pr": 4203,
+  "title": "Ensure photon energy from cutoff is deposited as heat (#4203)"
+ },
  "5d6350159b4973efb5e24caafbca00cd8a73fffe": {
   "author": "dylanpulver",
   "pr": 4234,
