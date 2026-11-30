@@ -194,6 +194,11 @@
   "pr": 4114,
   "title": "Fix zero k-effective in random ray runs with generations_per_batch > 1 (#4114)"
  },
+ "754c3e0eb638e7f675af0c62d986331077cb8f7f": {
+  "author": "jtramm",
+  "pr": 4249,
+  "title": "Random Ray Domain Decomposed Ray Handoff Improvement (#4249)"
+ },
  "79d395c31842c4370c973ff76b851ed4c1c148d6": {
   "author": "barlowa124",
   "pr": 4188,
