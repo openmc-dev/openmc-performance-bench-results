@@ -84,6 +84,11 @@
   "pr": 4169,
   "title": "Fix temperature interpolation at the high endpoint (#4169)"
  },
+ "32b7c1d0afb13dd6876f951673fc84b10dae4f4d": {
+  "author": "Grego01-biot",
+  "pr": 4214,
+  "title": "Adding multigroup photon transport capability in RR mode (#4214)"
+ },
  "33eaa7cf200c57045f562b1042d875bd5ec263d9": {
   "author": "amandalund",
   "pr": 4108,
