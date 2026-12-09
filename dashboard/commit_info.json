@@ -364,6 +364,11 @@
   "pr": 4224,
   "title": "Fix event particle cleanup between library runs (#4224)"
  },
+ "d3e1e33e661167840205b74a093c8e2fc3220177": {
+  "author": "paulromano",
+  "pr": 4253,
+  "title": "Fix plotting outside lattices without an outer universe (#4253)"
+ },
  "d7d3284a1b13d7cae020e0d8fea9f1e60d91b18b": {
   "author": "viktormai",
   "pr": 4012,
