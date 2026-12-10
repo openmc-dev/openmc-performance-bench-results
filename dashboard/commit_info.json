@@ -369,6 +369,11 @@
   "pr": 4224,
   "title": "Fix event particle cleanup between library runs (#4224)"
  },
+ "d11f5f37f687300a95c0c899ef9f88da34ae4df5": {
+  "author": "nelsonag",
+  "pr": 4232,
+  "title": "Deprecated Macroscopic Class (#4232)"
+ },
  "d3e1e33e661167840205b74a093c8e2fc3220177": {
   "author": "paulromano",
   "pr": 4253,
