@@ -399,6 +399,11 @@
   "pr": 4240,
   "title": "Reshape each mesh filter along its expanded axes (#4240)"
  },
+ "e056890bc7b3fc20b19a84c8775e6ca634cbaa0f": {
+  "author": "paulromano",
+  "pr": 4289,
+  "title": "Collection of docstring improvements (#4289)"
+ },
  "e13e94001590522e679c50f2e8a5e4d5b4d14704": {
   "author": "GuySten",
   "pr": 4083,
