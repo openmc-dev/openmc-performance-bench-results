@@ -79,6 +79,11 @@
   "pr": 4143,
   "title": "Set format install to fix git repo builds (#4143)"
  },
+ "229d952b79af379ab93ed236d61978e98d40f9c2": {
+  "author": "nuclearkevin",
+  "pr": 4298,
+  "title": "Reset random ray timers (#4298)"
+ },
  "2d02d0b9b16584bbcfe3cb4f0466f8c5e36a8685": {
   "author": "kawacukennedy",
   "pr": 4074,
