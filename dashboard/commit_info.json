@@ -374,6 +374,11 @@
   "pr": 4197,
   "title": "Find HDF5 in OpenMCConfig.cmake for projects that link against OpenMC (#4197)"
  },
+ "be70b06fa487d064b54bb74d7f10fac826b2b798": {
+  "author": "eepeterson",
+  "pr": 3986,
+  "title": "Implement sparse matrix operations to support new CRAM solver in C++ (#3986)"
+ },
  "c423a769ffcb87275c1e651e37fa1144e39fccb6": {
   "author": "GuySten",
   "pr": 4123,
