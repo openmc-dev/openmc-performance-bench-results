@@ -129,6 +129,11 @@
   "pr": 3889,
   "title": "Add XDG support for unstructured mesh tallies (#3889)"
  },
+ "4363d7176deaf61b855de79e04ffb044fbf15d58": {
+  "author": "ondrejch",
+  "pr": 4182,
+  "title": "Fix double filter weighting of delayed-nu-fission with EnergyoutFilter and DelayedGroupFilter (#4182)"
+ },
  "438b05db776c9fe47b5c6461ab37ac795c844974": {
   "author": "JROChub",
   "pr": 4112,
