@@ -59,6 +59,11 @@
   "pr": 4284,
   "title": "Require human review before opening pull requests (#4284)"
  },
+ "19be9b432b8b24c31b7ccebf0333562b9f6e5214": {
+  "author": "tjlaboss",
+  "pr": 4294,
+  "title": "Fix density_units='sum' with weight fractions (#4294)"
+ },
  "1d75981dbf3fd78962e516c12b550d034f2e7daa": {
   "author": "paulromano",
   "pr": 4134,
