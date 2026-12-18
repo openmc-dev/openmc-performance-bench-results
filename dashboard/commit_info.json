@@ -309,6 +309,11 @@
   "pr": 4172,
   "title": "Clarify AI disclosure and security reporting policies (#4172)"
  },
+ "a66583d57f37f762097c8b65260b4ffaaa0c0d21": {
+  "author": "shikhar413",
+  "pr": 4296,
+  "title": "Allow (n,elastic) matrix as an MGXS type (#4296)"
+ },
  "aa4afc41eb5421fb77351da863bca150be106a5e": {
   "author": "GuySten",
   "pr": 4157,
