@@ -219,6 +219,11 @@
   "pr": 4173,
   "title": "Close tally group for internal tallies on statepoint load (#4173)"
  },
+ "687f630f8c65f6b21d3810e01f594d32269af43e": {
+  "author": "jtramm",
+  "pr": 4288,
+  "title": "Prepare an XDG mesh for point location only once (#4288)"
+ },
  "692e5389483c3f3faeedff2681922fdb7e0f5edc": {
   "author": "kvnloo",
   "pr": 4150,
