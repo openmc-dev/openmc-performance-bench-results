@@ -234,6 +234,11 @@
   "pr": 4288,
   "title": "Prepare an XDG mesh for point location only once (#4288)"
  },
+ "68a6fef55d79e25bfde073ed175adf917f7f49ac": {
+  "author": "colingold",
+  "pr": 4300,
+  "title": "Fix MG temperature interpolation above the lowest interval (#4300)"
+ },
  "692e5389483c3f3faeedff2681922fdb7e0f5edc": {
   "author": "kvnloo",
   "pr": 4150,
