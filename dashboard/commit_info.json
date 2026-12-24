@@ -429,6 +429,11 @@
   "pr": 4224,
   "title": "Fix event particle cleanup between library runs (#4224)"
  },
+ "cedaee7073941fbba7e3ca39457095a3265a20d9": {
+  "author": "paulromano",
+  "pr": 4307,
+  "title": "Include fmt/format.h directly and fix the empty MCPL bank test (#4307)"
+ },
  "d11f5f37f687300a95c0c899ef9f88da34ae4df5": {
   "author": "nelsonag",
   "pr": 4232,
