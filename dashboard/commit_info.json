@@ -214,6 +214,11 @@
   "pr": 4122,
   "title": "Reset settings leaked across openmc_finalize() (#4122)"
  },
+ "62f95f6ea8f8e2872f465ca8ee696459ba0c91b4": {
+  "author": "andreaenea0",
+  "pr": 4302,
+  "title": "Alphabetize class links within API sidebar groups (#4302)"
+ },
  "656f9bcca86734147e1a377ed3b36b9a98a0b636": {
   "author": "Jarvis2001",
   "pr": 3877,
